@@ -1,0 +1,7 @@
+{
+  "prompt": "A vast, dimly lit banquet hall seen from above. One ornate table at the top occupies nearly the entire frame — piled high with golden food, glowing chandeliers, overflowing abundance — with a single figure seated at it. Below, thousands of tiny, barely visible silhouettes crowd a narrow strip of cold stone floor at the bottom edge of the image, sharing almost nothing. No labels, no text, no charts. The composition itself is the data: the overwhelming space consumed by one versus the compressed existence of many. Hyper-detailed, cinematic lighting, muted tones with gold at the top fading to grey-blue at the bottom. Shot from directly above like a surveillance god's eye. Editorial photography style, magazine cover quality.",
+  "model": "DALL-E 3",
+  "dataset_name": "World Inequality Database (WID.world)",
+  "dataset_url": "https://wid.world/data/",
+  "insight": "The richest 1% hold more wealth than the bottom 50% combined, a gap that has widened every decade since 1980."
+}
